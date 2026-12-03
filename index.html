@@ -1,577 +1,551 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Qazi Touqeer | Bigg Boss 20 Rockstar, Singer &amp; Lifestyle</title>
-
-  <!-- SEO & Open Graph Social Sharing Previews -->
-  <meta name="description" content="Celebrate Qazi Touqeer's commendable Bigg Boss 20 journey! From winning Fame Gurukul to lifting BB20 to a universal level with unmatched dressing style, humor, singing, and kindness." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Qazi Touqeer | Bigg Boss 20 — Real Rockstar, Baby!" />
-  <meta property="og:description" content="He lifted Bigg Boss 20 to a universal level with his dressing style, humor, soulful singing, and pure kindness. Support Qazi Touqeer (@qazitouqeer_official)!" />
-  <meta property="og:image" content="https://vaishnavibolij.github.io/Qazi-Touqeer/IMG_6326.jpeg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Qazi Touqeer | Bigg Boss 20 — Real Rockstar, Baby!" />
-  <meta name="twitter:description" content="Dressing style, humor, singing, and pure kindness—Qazi Touqeer is the real rockstar of Bigg Boss 20!" />
-  <meta name="twitter:image" content="https://vaishnavibolij.github.io/Qazi-Touqeer/IMG_6326.jpeg" />
-
-  <style>
-    :root {
-      --bg: #0f0f13;
-      --card: #191922;
-      --card-hover: #21212d;
-      --text: #f4f4f8;
-      --muted: #b0b0c0;
-      --accent: #e11d48;
-      --accent-hover: #be123c;
-      --gold: #f59e0b;
-      --border: #2a2a38;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    /* Top Voting Ticker */
-    .voting-ticker {
-      background: linear-gradient(90deg, #e11d48, #b91c1c, #d97706);
-      color: #fff;
-      text-align: center;
-      padding: 0.65rem 1rem;
-      font-size: 0.9rem;
-      font-weight: 700;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.4);
-    }
-    .voting-ticker a {
-      color: #fff;
-      text-decoration: underline;
-      margin-left: 0.4rem;
-    }
-
-    header {
-      padding: 3.5rem 1.5rem 3rem;
-      text-align: center;
-      background: radial-gradient(circle at top, #2d1537 0%, #161320 55%, #0f0f13 100%);
-      border-bottom: 1px solid var(--border);
-    }
-    .badge {
-      display: inline-block;
-      background: var(--accent);
-      color: #fff;
-      padding: 0.35rem 0.95rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      margin-bottom: 0.9rem;
-    }
-    header h1 {
-      font-size: 2.75rem;
-      margin-bottom: 0.4rem;
-      letter-spacing: -0.02em;
-    }
-    .tagline {
-      color: var(--gold);
-      font-weight: 700;
-      font-size: 1.15rem;
-      margin-bottom: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-    header p {
-      color: var(--muted);
-      max-width: 660px;
-      margin: 0 auto 1.4rem;
-      font-size: 1.02rem;
-    }
-
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.75rem;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.65rem 1.25rem;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-primary {
-      background: linear-gradient(135deg, #e11d48, #db2777);
-      color: #fff;
-    }
-    .btn-gold {
-      background: linear-gradient(135deg, #f59e0b, #d97706);
-      color: #111;
-      font-weight: 700;
-    }
-    .btn-outline {
-      background: rgba(255,255,255,0.05);
-      color: var(--text);
-      border-color: var(--border);
-    }
-    .btn-outline:hover { background: rgba(255,255,255,0.1); }
-
-    main {
-      max-width: 960px;
-      margin: 2.5rem auto;
-      padding: 0 1.5rem;
-      display: grid;
-      gap: 1.75rem;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.75rem;
-    }
-    .card h2 {
-      font-size: 1.45rem;
-      margin-bottom: 0.9rem;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    /* Tribute Pillars */
-    .tribute-highlight {
-      background: linear-gradient(145deg, #1f1726, #191922);
-      border-color: rgba(225, 29, 72, 0.45);
-    }
-    .tribute-lead {
-      color: var(--text);
-      font-size: 1.04rem;
-      margin-bottom: 1.25rem;
-    }
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1rem;
-    }
-    .pillar {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem;
-    }
-    .pillar h3 {
-      font-size: 1rem;
-      color: var(--gold);
-      margin-bottom: 0.35rem;
-    }
-    .pillar p {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    /* Photo Gallery */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1.1rem;
-      margin-top: 1rem;
-    }
-    .gallery-item {
-      background: #121218;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-    .gallery-item:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-    .gallery-item img {
-      width: 100%;
-      height: 290px;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-    }
-    .gallery-caption {
-      padding: 0.9rem;
-    }
-    .gallery-caption strong {
-      display: block;
-      color: var(--text);
-      font-size: 0.96rem;
-      margin-bottom: 0.25rem;
-    }
-    .gallery-caption span {
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    /* Voting Section */
-    .voting-box {
-      background: linear-gradient(135deg, rgba(225,29,72,0.16), rgba(245,158,11,0.12));
-      border: 1px solid rgba(245,158,11,0.45);
-    }
-    .vote-steps {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-      margin: 1.1rem 0 1.4rem;
-    }
-    .vote-step {
-      background: rgba(15,15,19,0.75);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem;
-    }
-    .vote-step strong {
-      color: var(--gold);
-      display: block;
-      margin-bottom: 0.3rem;
-    }
-    .vote-step span {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    ul { padding-left: 1.25rem; }
-    li { margin-bottom: 0.55rem; color: var(--muted); }
-    li strong { color: var(--text); }
-
-    /* Fan Wall / Guestbook */
-    .fan-form {
-      display: grid;
-      gap: 0.85rem;
-      margin-bottom: 1.5rem;
-    }
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.85rem;
-    }
-    @media (max-width: 600px) {
-      .form-row { grid-template-columns: 1fr; }
-      header h1 { font-size: 2.15rem; }
-    }
-    input, textarea {
-      width: 100%;
-      background: #121218;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.7rem 0.9rem;
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.95rem;
-    }
-    input:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-    }
-    .wall-list {
-      display: grid;
-      gap: 0.85rem;
-    }
-    .wall-entry {
-      background: #121218;
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      border-radius: 8px;
-      padding: 0.95rem 1.1rem;
-    }
-    .wall-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.85rem;
-      color: var(--gold);
-      font-weight: 600;
-      margin-bottom: 0.35rem;
-    }
-    .wall-entry p {
-      color: var(--text);
-      font-size: 0.95rem;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2.25rem 1rem;
-      color: var(--muted);
-      font-size: 0.88rem;
-      border-top: 1px solid var(--border);
-      margin-top: 2.5rem;
-    }
-    footer a { color: var(--gold); text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Qazi Touqeer | Bigg Boss 20 Rockstar, Singer & Lifestyle</title>
+<!-- SEO & Open Graph Social Sharing Previews -->
+<meta name="description" content="Celebrate Qazi Touqeer's commendable Bigg Boss 20 journey! From winning Fame Gurukul to lifting BB20 to a universal level with unmatched dressing style, humor, singing, and kindness." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Qazi Touqeer | Bigg Boss 20 — Real Rockstar, Baby!" />
+<meta property="og:description" content="He lifted Bigg Boss 20 to a universal level with his dressing style, humor, soulful singing, and pure kindness. Support Qazi Touqeer (@qazitouqeer_official)!" />
+<meta property="og:image" content="https://mythinkwayvaish.github.io/QaziTouqeer/IMG_6326.jpeg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Qazi Touqeer | Bigg Boss 20 — Real Rockstar, Baby!" />
+<meta name="twitter:description" content="Dressing style, humor, singing, and pure kindness—Qazi Touqeer is the real rockstar of Bigg Boss 20!" />
+<meta name="twitter:image" content="https://mythinkwayvaish.github.io/QaziTouqeer/IMG_6326.jpeg" />
+<style>
+:root {
+--bg: #0f0f13;
+--card: #191922;
+--card-hover: #21212d;
+--text: #f4f4f8;
+--muted: #b0b0c0;
+--accent: #e11d48;
+--accent-hover: #be123c;
+--gold: #f59e0b;
+--border: #2a2a38;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+background: var(--bg);
+color: var(--text);
+line-height: 1.6;
+}
+/* Top Voting Ticker */
+.voting-ticker {
+background: linear-gradient(90deg, #e11d48, #b91c1c, #d97706);
+color: #fff;
+text-align: center;
+padding: 0.65rem 1rem;
+font-size: 0.9rem;
+font-weight: 700;
+position: sticky;
+top: 0;
+z-index: 100;
+box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+}
+.voting-ticker a {
+color: #fff;
+text-decoration: underline;
+margin-left: 0.4rem;
+}
+header {
+padding: 3.5rem 1.5rem 3rem;
+text-align: center;
+background: radial-gradient(circle at top, #2d1537 0%, #161320 55%, #0f0f13 100%);
+border-bottom: 1px solid var(--border);
+}
+.badge {
+display: inline-block;
+background: var(--accent);
+color: #fff;
+padding: 0.35rem 0.95rem;
+border-radius: 999px;
+font-size: 0.85rem;
+font-weight: 700;
+letter-spacing: 0.03em;
+margin-bottom: 0.9rem;
+}
+header h1 {
+font-size: 2.75rem;
+margin-bottom: 0.4rem;
+letter-spacing: -0.02em;
+}
+.tagline {
+color: var(--gold);
+font-weight: 700;
+font-size: 1.15rem;
+margin-bottom: 0.75rem;
+text-transform: uppercase;
+letter-spacing: 0.06em;
+}
+header p {
+color: var(--muted);
+max-width: 660px;
+margin: 0 auto 1.4rem;
+font-size: 1.02rem;
+}
+.cta-row {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 0.75rem;
+}
+.btn {
+display: inline-flex;
+align-items: center;
+gap: 0.45rem;
+padding: 0.65rem 1.25rem;
+border-radius: 999px;
+font-weight: 600;
+font-size: 0.92rem;
+text-decoration: none;
+cursor: pointer;
+border: 1px solid transparent;
+transition: transform 0.15s ease, background 0.15s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary {
+background: linear-gradient(135deg, #e11d48, #db2777);
+color: #fff;
+}
+.btn-gold {
+background: linear-gradient(135deg, #f59e0b, #d97706);
+color: #111;
+font-weight: 700;
+}
+.btn-outline {
+background: rgba(255,255,255,0.05);
+color: var(--text);
+border-color: var(--border);
+}
+.btn-outline:hover { background: rgba(255,255,255,0.1); }
+main {
+max-width: 960px;
+margin: 2.5rem auto;
+padding: 0 1.5rem;
+display: grid;
+gap: 1.75rem;
+}
+.card {
+background: var(--card);
+border: 1px solid var(--border);
+border-radius: 14px;
+padding: 1.75rem;
+}
+.card h2 {
+font-size: 1.45rem;
+margin-bottom: 0.9rem;
+color: #fff;
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+/* Tribute Pillars */
+.tribute-highlight {
+background: linear-gradient(145deg, #1f1726, #191922);
+border-color: rgba(225, 29, 72, 0.45);
+}
+.tribute-lead {
+color: var(--text);
+font-size: 1.04rem;
+margin-bottom: 1.25rem;
+}
+.pillars-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 1rem;
+}
+.pillar {
+background: rgba(255,255,255,0.03);
+border: 1px solid var(--border);
+border-radius: 10px;
+padding: 1rem;
+}
+.pillar h3 {
+font-size: 1rem;
+color: var(--gold);
+margin-bottom: 0.35rem;
+}
+.pillar p {
+font-size: 0.9rem;
+color: var(--muted);
+}
+/* Photo Gallery */
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 1.1rem;
+margin-top: 1rem;
+}
+.gallery-item {
+background: #121218;
+border: 1px solid var(--border);
+border-radius: 12px;
+overflow: hidden;
+transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.gallery-item:hover {
+transform: translateY(-4px);
+border-color: var(--accent);
+}
+.gallery-item img {
+width: 100%;
+height: 290px;
+object-fit: cover;
+object-position: top center;
+display: block;
+}
+.gallery-caption {
+padding: 0.9rem;
+}
+.gallery-caption strong {
+display: block;
+color: var(--text);
+font-size: 0.96rem;
+margin-bottom: 0.25rem;
+}
+.gallery-caption span {
+color: var(--muted);
+font-size: 0.85rem;
+}
+/* Voting Section */
+.voting-box {
+background: linear-gradient(135deg, rgba(225,29,72,0.16), rgba(245,158,11,0.12));
+border: 1px solid rgba(245,158,11,0.45);
+}
+.vote-steps {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 1rem;
+margin: 1.1rem 0 1.4rem;
+}
+.vote-step {
+background: rgba(15,15,19,0.75);
+border: 1px solid var(--border);
+border-radius: 10px;
+padding: 1rem;
+}
+.vote-step strong {
+color: var(--gold);
+display: block;
+margin-bottom: 0.3rem;
+}
+.vote-step span {
+color: var(--muted);
+font-size: 0.9rem;
+}
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.55rem; color: var(--muted); }
+li strong { color: var(--text); }
+/* Fan Wall / Guestbook */
+.fan-form {
+display: grid;
+gap: 0.85rem;
+margin-bottom: 1.5rem;
+}
+.form-row {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 0.85rem;
+}
+@media (max-width: 600px) {
+.form-row { grid-template-columns: 1fr; }
+header h1 { font-size: 2.15rem; }
+}
+input, textarea {
+width: 100%;
+background: #121218;
+border: 1px solid var(--border);
+border-radius: 8px;
+padding: 0.7rem 0.9rem;
+color: var(--text);
+font-family: inherit;
+font-size: 0.95rem;
+}
+input:focus, textarea:focus {
+outline: none;
+border-color: var(--accent);
+}
+.wall-list {
+display: grid;
+gap: 0.85rem;
+}
+.wall-entry {
+background: #121218;
+border: 1px solid var(--border);
+border-left: 3px solid var(--accent);
+border-radius: 8px;
+padding: 0.95rem 1.1rem;
+}
+.wall-meta {
+display: flex;
+justify-content: space-between;
+font-size: 0.85rem;
+color: var(--gold);
+font-weight: 600;
+margin-bottom: 0.35rem;
+}
+.wall-entry p {
+color: var(--text);
+font-size: 0.95rem;
+}
+footer {
+text-align: center;
+padding: 2.25rem 1rem;
+color: var(--muted);
+font-size: 0.88rem;
+border-top: 1px solid var(--border);
+margin-top: 2.5rem;
+}
+footer a { color: var(--gold); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+</style>
 </head>
 <body>
-
-  <div class="voting-ticker">
-    🔥 Support Qazi Touqeer in Bigg Boss 20 — Keep the Real Rockstar Shining!
-    <a href="#vote-section">Vote Now</a>
-  </div>
-
-  <header>
-    <span class="badge">Bigg Boss 20 • Singer &amp; Performer</span>
-    <h1>Qazi Touqeer</h1>
-    <div class="tagline">“I Am a Rockstar, Baby!”</div>
-    <p>
-      From winning <em>Fame Gurukul</em> (2005) to lifting <em>Bigg Boss 20</em> to a universal level with unmatched dressing style, humor, soulful singing, and pure kindness.
-    </p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer">
-        Follow @qazitouqeer_official
-      </a>
-      <a class="btn btn-gold" href="#vote-section">
-        Support &amp; Vote BB20
-      </a>
-      <a class="btn btn-outline" href="#fan-wall">
-        Sign Fan Wall
-      </a>
-    </div>
-  </header>
-
-  <main>
-    <!-- Bigg Boss 20 Commendable Journey Tribute -->
-    <section class="card tribute-highlight">
-      <h2>🎸 Commendable Bigg Boss 20 Journey</h2>
-      <p class="tribute-lead">
-        Qazi Touqeer's journey in <em>Bigg Boss 20</em> has been truly commendable—he lifted the entire show to a universal level. Through his fearless dressing style, spontaneous humor, soul-stirring singing, and genuine kindness toward everyone around him, audiences from every walk of life felt deeply connected to him. He proved once again why he is a <strong>real rockstar, baby!</strong>
-      </p>
-      <div class="pillars-grid">
-        <div class="pillar">
-          <h3>🕶 Dressing Style</h3>
-          <p>Trendsetting streetwear, layered jackets, and bold ethnic looks that sparked nonstop fashion buzz.</p>
-        </div>
-        <div class="pillar">
-          <h3>😄 Effortless Humor</h3>
-          <p>Unfiltered wit and playful energy that turned tense house moments into unforgettable entertainment.</p>
-        </div>
-        <div class="pillar">
-          <h3>🎤 Soulful Singing</h3>
-          <p>Raw, no-autotune vocals that filled the house with music, nostalgia, and concert-level vibes.</p>
-        </div>
-        <div class="pillar">
-          <h3>❤ True Kindness</h3>
-          <p>A grounded, big-hearted human spirit that won genuine respect and emotional connection from viewers.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Rockstar Style & Stage Gallery wired directly to your GitHub repo photos -->
-    <section class="card">
-      <h2>📸 Rockstar Style &amp; Stage Gallery</h2>
-      <p style="color: var(--muted); font-size: 0.95rem;">
-        Iconic snapshots capturing Qazi Touqeer's signature rockstar persona, stage presence, and timeless look.
-      </p>
-      <div class="gallery-grid">
-        <div class="gallery-item">
-          <img src="IMG_6326.jpeg" alt="Qazi Touqeer Signature Rockstar Look" />
-          <div class="gallery-caption">
-            <strong>Signature Rockstar Look</strong>
-            <span>Unmistakable style, confidence, and stage aura.</span>
-          </div>
-        </div>
-        <div class="gallery-item">
-          <img src="IMG_6328.jpeg" alt="Qazi Touqeer Bigg Boss 20 & Stage Presence" />
-          <div class="gallery-caption">
-            <strong>From Srinagar to National Spotlight</strong>
-            <span>Carrying Kashmir's musical pride from Fame Gurukul to Bigg Boss 20.</span>
-          </div>
-        </div>
-        <div class="gallery-item">
-          <img src="IMG_6328.jpeg“ alt="Qazi Touqeer Live Performer Portrait" />
-          <div class="gallery-caption">
-            <strong>Unfiltered &amp; Unstoppable</strong>
-            <span>Style, humor, singing, and kindness—the real rockstar spirit.</span>
-          </div>
-        </div>
-      </div>
-      <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--muted);">
-        Want more recent looks? Check out <a href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer" style="color: var(--gold);">@qazitouqeer_official</a> on Instagram.
-      </p>
-    </section>
-
-    <!-- Bigg Boss 20 Voting Banner -->
-    <section class="card voting-box" id="vote-section">
-      <h2>🗳 Bigg Boss 20 Voting &amp; Fan Support</h2>
-      <p style="color: var(--text);">
-        Every vote counts when nominations open! Follow these quick steps to keep Qazi Touqeer shining in the Bigg Boss 20 house:
-      </p>
-      <div class="vote-steps">
-        <div class="vote-step">
-          <strong>1. Open Official Streaming App</strong>
-          <span>Launch the JioCinema / JioHotstar app and log in with your mobile number.</span>
-        </div>
-        <div class="vote-step">
-          <strong>2. Go to Bigg Boss 20</strong>
-          <span>Tap the <em>Bigg Boss 20</em> banner and open the <strong>Vote Now</strong> section during active voting hours.</span>
-        </div>
-        <div class="vote-step">
-          <strong>3. Select Qazi Touqeer</strong>
-          <span>Tap on <strong>Qazi Touqeer</strong>, submit your votes, and share this page with fellow fans!</span>
-        </div>
-      </div>
-      <div class="cta-row" style="justify-content: flex-start;">
-        <a class="btn btn-gold" href="https://www.jiocinema.com/" target="_blank" rel="noopener noreferrer">
-          Open JioCinema
-        </a>
-        <a class="btn btn-primary" href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer">
-          Official Instagram
-        </a>
-        <button class="btn btn-outline" type="button" onclick="copyShareLink()">
-          📋 Copy Fan Page Link
-        </button>
-      </div>
-      <p id="copy-status" style="color: var(--gold); font-size: 0.85rem; margin-top: 0.6rem; display: none;">
-        Link copied! Share it in your WhatsApp and Instagram fan groups.
-      </p>
-    </section>
-
-    <!-- Biography & Career -->
-    <section class="card">
-      <h2>🎵 Biography &amp; Career Highlights</h2>
-      <ul>
-        <li><strong>Full Name:</strong> Touqeer Ahmad Qazi (Qazi Touqeer)</li>
-        <li><strong>Born:</strong> June 4, 1986 • Srinagar, Jammu &amp; Kashmir, India</li>
-        <li><strong>Official Instagram:</strong> <a href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer" style="color: var(--gold);">@qazitouqeer_official</a></li>
-        <li><strong>Fame Gurukul (2005):</strong> Co-winner alongside Ruprekha Banerjee, creating nationwide fan mania and iconic performances like <em>Yeh Pal</em> and <em>I Am The Best</em>.</li>
-        <li><strong>Bigg Boss 20 (2026):</strong> Returned to reality television in September 2026, winning hearts across generations with his music, style, humor, and warmth.</li>
-        <li><strong>Family:</strong> Married to Dr. Syed Hifsa Qazi (dentist); younger brother Qazi Touseef.</li>
-      </ul>
-    </section>
-
-    <!-- Interactive Fan Wall / Guestbook -->
-    <section class="card" id="fan-wall">
-      <h2>💬 Rockstar Fan Wall &amp; Guestbook</h2>
-      <p style="color: var(--muted); margin-bottom: 1rem;">
-        Drop a tribute message for Qazi Touqeer! Your note appears immediately on the wall below.
-      </p>
-      <form class="fan-form" onsubmit="addFanMessage(event)">
-        <div class="form-row">
-          <input type="text" id="fan-name" placeholder="Your Name (e.g., Aarav)" required />
-          <input type="text" id="fan-city" placeholder="Your City (e.g., Srinagar, Mumbai)" required />
-        </div>
-        <textarea id="fan-msg" rows="3" placeholder="Write your message for Qazi Touqeer..." required></textarea>
-        <div>
-          <button type="submit" class="btn btn-primary">Post Tribute to Wall</button>
-        </div>
-      </form>
-
-      <div class="wall-list" id="wall-list">
-        <div class="wall-entry">
-          <div class="wall-meta">
-            <span>Zoya • Srinagar</span>
-            <span>BB20 Rockstar Fan</span>
-          </div>
-          <p>From Fame Gurukul to Bigg Boss 20, nobody brings pure heart, music, and style like Qazi bhai! Real rockstar baby!</p>
-        </div>
-        <div class="wall-entry">
-          <div class="wall-meta">
-            <span>Rohan • Mumbai</span>
-            <span>BB20 Viewer</span>
-          </div>
-          <p>Watching BB20 only for Qazi's outfits, sense of humor, and kindness toward everyone in the house. Full support!</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    Fan tribute site for <strong>Qazi Touqeer</strong> • Follow on Instagram:
-    <a href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer">@qazitouqeer_official</a>
-  </footer>
-
-  <script>
-    function copyShareLink() {
-      const url = window.location.href;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(() => {
-          const status = document.getElementById('copy-status');
-          status.style.display = 'block';
-          setTimeout(() => { status.style.display = 'none'; }, 3500);
-        });
-      }
-    }
-
-    function escapeHTML(str) {
-      return str.replace(/[&<>"']/g, function(m) {
-        return ({
-          '&': '&amp;',
-          '<': '&lt;',
-          '>': '&gt;',
-          '"': '&quot;',
-          "'": '&#39;'
-        })[m];
-      });
-    }
-
-    function renderSavedMessages() {
-      const saved = JSON.parse(localStorage.getItem('qazi_fan_wall') || '[]');
-      const wall = document.getElementById('wall-list');
-      saved.forEach(item => {
-        const div = document.createElement('div');
-        div.className = 'wall-entry';
-        div.innerHTML = `
-          <div class="wall-meta">
-            <span>${escapeHTML(item.name)} • ${escapeHTML(item.city)}</span>
-            <span>${escapeHTML(item.date)}</span>
-          </div>
-          <p>${escapeHTML(item.msg)}</p>
-        `;
-        wall.prepend(div);
-      });
-    }
-
-    function addFanMessage(e) {
-      e.preventDefault();
-      const nameInput = document.getElementById('fan-name');
-      const cityInput = document.getElementById('fan-city');
-      const msgInput = document.getElementById('fan-msg');
-
-      const entry = {
-        name: nameInput.value.trim(),
-        city: cityInput.value.trim(),
-        msg: msgInput.value.trim(),
-        date: 'Just now'
-      };
-
-      if (!entry.name || !entry.city || !entry.msg) return;
-
-      const saved = JSON.parse(localStorage.getItem('qazi_fan_wall') || '[]');
-      saved.push(entry);
-      localStorage.setItem('qazi_fan_wall', JSON.stringify(saved));
-
-      const wall = document.getElementById('wall-list');
-      const div = document.createElement('div');
-      div.className = 'wall-entry';
-      div.innerHTML = `
-        <div class="wall-meta">
-          <span>${escapeHTML(entry.name)} • ${escapeHTML(entry.city)}</span>
-          <span>Just now</span>
-        </div>
-        <p>${escapeHTML(entry.msg)}</p>
-      `;
-      wall.prepend(div);
-
-      nameInput.value = '';
-      cityInput.value = '';
-      msgInput.value = '';
-    }
-
-    renderSavedMessages();
-  </script>
+<div class="voting-ticker">
+🔥 Support Qazi Touqeer in Bigg Boss 20 — Keep the Real Rockstar Shining!
+<a href="#vote-section">Vote Now</a>
+</div>
+<header>
+<span class="badge">Bigg Boss 20 • Singer & Performer</span>
+<h1>Qazi Touqeer</h1>
+<div class="tagline">“I Am a Rockstar, Baby!”</div>
+<p>
+From winning <em>Fame Gurukul</em> (2005) to lifting <em>Bigg Boss 20</em> to a universal level with unmatched dressing style, humor, soulful singing, and pure kindness.
+</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer">
+Follow @qazitouqeer_official
+</a>
+<a class="btn btn-gold" href="#vote-section">
+Support & Vote BB20
+</a>
+<a class="btn btn-outline" href="#fan-wall">
+Sign Fan Wall
+</a>
+</div>
+</header>
+<main>
+<!-- Bigg Boss 20 Commendable Journey Tribute -->
+<section class="card tribute-highlight">
+<h2>🎸 Commendable Bigg Boss 20 Journey</h2>
+<p class="tribute-lead">
+Qazi Touqeer's journey in <em>Bigg Boss 20</em> has been truly commendable—he lifted the entire show to a universal level. Through his fearless dressing style, spontaneous humor, soul-stirring singing, and genuine kindness toward everyone around him, audiences from every walk of life felt deeply connected to him. He proved once again why he is a <strong>real rockstar, baby!</strong>
+</p>
+<div class="pillars-grid">
+<div class="pillar">
+<h3>🕶 Dressing Style</h3>
+<p>Trendsetting streetwear, layered jackets, and bold ethnic looks that sparked nonstop fashion buzz.</p>
+</div>
+<div class="pillar">
+<h3>😄 Effortless Humor</h3>
+<p>Unfiltered wit and playful energy that turned tense house moments into unforgettable entertainment.</p>
+</div>
+<div class="pillar">
+<h3>🎤 Soulful Singing</h3>
+<p>Raw, no-autotune vocals that filled the house with music, nostalgia, and concert-level vibes.</p>
+</div>
+<div class="pillar">
+<h3>❤ True Kindness</h3>
+<p>A grounded, big-hearted human spirit that won genuine respect and emotional connection from viewers.</p>
+</div>
+</div>
+</section>
+<!-- Rockstar Style & Stage Gallery wired directly to your GitHub repo photos -->
+<section class="card">
+<h2>📸 Rockstar Style & Stage Gallery</h2>
+<p style="color: var(--muted); font-size: 0.95rem;">
+Iconic snapshots capturing Qazi Touqeer's signature rockstar persona, stage presence, and timeless look.
+</p>
+<div class="gallery-grid">
+<div class="gallery-item">
+<img src="IMG_6326.jpeg" alt="Qazi Touqeer Signature Rockstar Look" />
+<div class="gallery-caption">
+<strong>Signature Rockstar Look</strong>
+<span>Unmistakable style, confidence, and stage aura.</span>
+</div>
+</div>
+<div class="gallery-item">
+<img src="IMG_6328.jpeg" alt="Qazi Touqeer Bigg Boss 20 & Stage Presence" />
+<div class="gallery-caption">
+<strong>From Srinagar to National Spotlight</strong>
+<span>Carrying Kashmir's musical pride from Fame Gurukul to Bigg Boss 20.</span>
+</div>
+</div>
+<!-- Replaces the broken Wikimedia photo: upload IMG_6329.jpeg to your repo -->
+<div class="gallery-item">
+<img src="IMG_6329.jpeg" alt="Qazi Touqeer Unfiltered & Unstoppable" onerror="this.src='IMG_6326.jpeg'" />
+<div class="gallery-caption">
+<strong>Unfiltered & Unstoppable</strong>
+<span>Style, humor, singing, and kindness—the real rockstar spirit.</span>
+</div>
+</div>
+<!-- Extra Photo Slot 4: upload IMG_6330.jpeg to your repo -->
+<div class="gallery-item">
+<img src="IMG_6330.jpeg" alt="Qazi Touqeer Bigg Boss 20 Fashion" onerror="this.closest('.gallery-item').style.display='none'" />
+<div class="gallery-caption">
+<strong>Trendsetting BB20 Style</strong>
+<span>Bold jackets, effortless swag, and iconic house moments.</span>
+</div>
+</div>
+<!-- Extra Photo Slot 5: upload IMG_6331.jpeg to your repo -->
+<div class="gallery-item">
+<img src="IMG_6331.jpeg" alt="Qazi Touqeer Soulful Music" onerror="this.closest('.gallery-item').style.display='none'" />
+<div class="gallery-caption">
+<strong>Soulful Vocals & Heart</strong>
+<span>Pure music and genuine warmth that won millions of hearts.</span>
+</div>
+</div>
+</div>
+<p style="margin-top: 1rem; font-size: 0.9rem; color: var(--muted);">
+Want more recent looks? Check out <a href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer" style="color: var(--gold);">@qazitouqeer_official</a> on Instagram.
+</p>
+</section>
+<!-- Bigg Boss 20 Voting Banner -->
+<section class="card voting-box" id="vote-section">
+<h2>🗳 Bigg Boss 20 Voting & Fan Support</h2>
+<p style="color: var(--text);">
+Every vote counts when nominations open! Follow these quick steps to keep Qazi Touqeer shining in the Bigg Boss 20 house:
+</p>
+<div class="vote-steps">
+<div class="vote-step">
+<strong>1. Open Official Streaming App</strong>
+<span>Launch the JioCinema / JioHotstar app and log in with your mobile number.</span>
+</div>
+<div class="vote-step">
+<strong>2. Go to Bigg Boss 20</strong>
+<span>Tap the <em>Bigg Boss 20</em> banner and open the <strong>Vote Now</strong> section during active voting hours.</span>
+</div>
+<div class="vote-step">
+<strong>3. Select Qazi Touqeer</strong>
+<span>Tap on <strong>Qazi Touqeer</strong>, submit your votes, and share this page with fellow fans!</span>
+</div>
+</div>
+<div class="cta-row" style="justify-content: flex-start;">
+<a class="btn btn-gold" href="https://www.jiocinema.com/" target="_blank" rel="noopener noreferrer">
+Open JioCinema
+</a>
+<a class="btn btn-primary" href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer">
+Official Instagram
+</a>
+<button class="btn btn-outline" type="button" onclick="copyShareLink()">
+📋 Copy Fan Page Link
+</button>
+</div>
+<p id="copy-status" style="color: var(--gold); font-size: 0.85rem; margin-top: 0.6rem; display: none;">
+Link copied! Share it in your WhatsApp and Instagram fan groups.
+</p>
+</section>
+<!-- Biography & Career -->
+<section class="card">
+<h2>🎵 Biography & Career Highlights</h2>
+<ul>
+<li><strong>Full Name:</strong> Touqeer Ahmad Qazi (Qazi Touqeer)</li>
+<li><strong>Born:</strong> June 4, 1986 • Srinagar, Jammu & Kashmir, India</li>
+<li><strong>Official Instagram:</strong> <a href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer" style="color: var(--gold);">@qazitouqeer_official</a></li>
+<li><strong>Fame Gurukul (2005):</strong> Co-winner alongside Ruprekha Banerjee, creating nationwide fan mania and iconic performances like <em>Yeh Pal</em> and <em>I Am The Best</em>.</li>
+<li><strong>Bigg Boss 20 (2026):</strong> Returned to reality television in September 2026, winning hearts across generations with his music, style, humor, and warmth.</li>
+<li><strong>Family:</strong> Married to Dr. Syed Hifsa Qazi (dentist); younger brother Qazi Touseef.</li>
+</ul>
+</section>
+<!-- Interactive Fan Wall / Guestbook -->
+<section class="card" id="fan-wall">
+<h2>💬 Rockstar Fan Wall & Guestbook</h2>
+<p style="color: var(--muted); margin-bottom: 1rem;">
+Drop a tribute message for Qazi Touqeer! Your note appears immediately on the wall below.
+</p>
+<form class="fan-form" onsubmit="addFanMessage(event)">
+<div class="form-row">
+<input type="text" id="fan-name" placeholder="Your Name (e.g., Aarav)" required />
+<input type="text" id="fan-city" placeholder="Your City (e.g., Srinagar, Mumbai)" required />
+</div>
+<textarea id="fan-msg" rows="3" placeholder="Write your message for Qazi Touqeer..." required></textarea>
+<div>
+<button type="submit" class="btn btn-primary">Post Tribute to Wall</button>
+</div>
+</form>
+<div class="wall-list" id="wall-list">
+<div class="wall-entry">
+<div class="wall-meta">
+<span>Zoya • Srinagar</span>
+<span>BB20 Rockstar Fan</span>
+</div>
+<p>From Fame Gurukul to Bigg Boss 20, nobody brings pure heart, music, and style like Qazi bhai! Real rockstar baby!</p>
+</div>
+<div class="wall-entry">
+<div class="wall-meta">
+<span>Rohan • Mumbai</span>
+<span>BB20 Viewer</span>
+</div>
+<p>Watching BB20 only for Qazi's outfits, sense of humor, and kindness toward everyone in the house. Full support!</p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+Fan tribute site for <strong>Qazi Touqeer</strong> • Follow on Instagram:
+<a href="https://www.instagram.com/qazitouqeer_official/" target="_blank" rel="noopener noreferrer">@qazitouqeer_official</a>
+</footer>
+<script>
+function copyShareLink() {
+const url = window.location.href;
+if (navigator.clipboard && navigator.clipboard.writeText) {
+navigator.clipboard.writeText(url).then(() => {
+const status = document.getElementById('copy-status');
+status.style.display = 'block';
+setTimeout(() => { status.style.display = 'none'; }, 3500);
+});
+}
+}
+function escapeHTML(str) {
+return str.replace(/[&<>"']/g, function(m) {
+return ({
+'&': '&',
+'<': '<',
+'>': '>',
+'"': '"',
+"'": '''
+})[m];
+});
+}
+function renderSavedMessages() {
+const saved = JSON.parse(localStorage.getItem('qazi_fan_wall') || '[]');
+const wall = document.getElementById('wall-list');
+saved.forEach(item => {
+const div = document.createElement('div');
+div.className = 'wall-entry';
+div.innerHTML = <div class="wall-meta"> <span>${escapeHTML(item.name)} • ${escapeHTML(item.city)}</span> <span>${escapeHTML(item.date)}</span> </div> <p>${escapeHTML(item.msg)}</p>;
+wall.prepend(div);
+});
+}
+function addFanMessage(e) {
+e.preventDefault();
+const nameInput = document.getElementById('fan-name');
+const cityInput = document.getElementById('fan-city');
+const msgInput = document.getElementById('fan-msg');
+const entry = {
+name: nameInput.value.trim(),
+city: cityInput.value.trim(),
+msg: msgInput.value.trim(),
+date: 'Just now'
+};
+if (!entry.name || !entry.city || !entry.msg) return;
+const saved = JSON.parse(localStorage.getItem('qazi_fan_wall') || '[]');
+saved.push(entry);
+localStorage.setItem('qazi_fan_wall', JSON.stringify(saved));
+const wall = document.getElementById('wall-list');
+const div = document.createElement('div');
+div.className = 'wall-entry';
+div.innerHTML = <div class="wall-meta"> <span>${escapeHTML(entry.name)} • ${escapeHTML(entry.city)}</span> <span>Just now</span> </div> <p>${escapeHTML(entry.msg)}</p>;
+wall.prepend(div);
+nameInput.value = '';
+cityInput.value = '';
+msgInput.value = '';
+}
+renderSavedMessages();
+</script>
 </body>
 </html>
